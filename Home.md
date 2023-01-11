@@ -1,3 +1,5 @@
+**How to get started** 
+
 Once you have the classes and the tables set up, you can start implementing the routes and controllers that handle the various actions in the bug tracker. For example, creating a new bug, updating an existing bug, listing all bugs, etc.
 
 Also, it's important to keep in mind that the implementation of the classes, tables, routes and controllers may change based on the specific requirements and constraints of the project.
